@@ -1,0 +1,14 @@
+.{
+    margin: 0%;
+    padding: 0%;
+}
+.container-fluid{
+height: 500px;
+padding-top: 200px;
+}
+.container-fluid2{
+    width: 1400px !important;
+    margin-left: 0px;
+    height: 40px;
+    padding-top: 15px;
+}
